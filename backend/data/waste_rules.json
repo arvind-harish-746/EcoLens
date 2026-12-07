@@ -1,0 +1,123 @@
+{
+  "bottle": {
+    "default_condition": "unknown",
+    "available_conditions": ["empty", "contaminated"],
+    "conditions": {
+      "empty": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Rinse lightly if needed and place in the dry recycling bin with cap secured.",
+        "warning": null
+      },
+      "contaminated": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Contains food or non-recyclable residue. Rinse thoroughly to recycle, or dispose in general waste.",
+        "warning": "Liquid or food residue can contaminate dry recyclables."
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Confirm the bottle is empty and dry before placing it in the dry recycling bin.",
+        "warning": null
+      }
+    }
+  },
+  "cup": {
+    "default_condition": "unknown",
+    "available_conditions": ["empty", "contaminated"],
+    "conditions": {
+      "empty": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "If clean paper/plastic, place in dry waste; if ceramic/reusable, keep and wash instead of discarding.",
+        "warning": null
+      },
+      "contaminated": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Dispose in general waste if soiled with drink or dairy residue, or rinse clean first.",
+        "warning": "Unrinsed beverage residue spoils paper and dry recycling streams."
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "check_and_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Empty any remaining liquid before placing disposable cups in dry waste.",
+        "warning": null
+      }
+    }
+  },
+  "book": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "dry_waste",
+        "action": "donate_or_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Donate or reuse if readable; otherwise recycle with dry paper waste.",
+        "warning": null
+      }
+    }
+  },
+  "battery": {
+    "default_condition": "unknown",
+    "available_conditions": ["intact", "damaged"],
+    "conditions": {
+      "intact": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Tape the terminals and drop off at an authorized e-waste or battery collection point.",
+        "warning": "Never place batteries in household dry or wet waste bins."
+      },
+      "damaged": {
+        "category": "hazardous_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Place in a non-conductive container away from flammables and bring to a hazardous e-waste facility.",
+        "warning": "Damaged or leaking batteries pose a fire and chemical hazard."
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Inspect for swelling or leaks, then drop off at an authorized e-waste collection point.",
+        "warning": "Fire risk if crushed in regular waste collection."
+      }
+    }
+  },
+  "banana_peel": {
+    "default_condition": "unknown",
+    "available_conditions": ["fresh", "contaminated"],
+    "conditions": {
+      "fresh": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Place in the wet/organic waste bin for composting.",
+        "warning": null
+      },
+      "contaminated": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "If mixed with non-compostable oil or chemicals, dispose in general waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Remove any plastic produce stickers and place in the wet/organic waste bin.",
+        "warning": null
+      }
+    }
+  }
+}
