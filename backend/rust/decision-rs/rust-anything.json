@@ -1,0 +1,116 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "decision/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "decision-rs",
+  "exports": [
+    {
+      "name": "resolve_condition",
+      "file": "decision/condition.py",
+      "line": 8,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "provided_condition",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "is_ignored_label",
+      "file": "decision/rules_engine.py",
+      "line": 52,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_available_conditions",
+      "file": "decision/rules_engine.py",
+      "line": 62,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "get_recommendation",
+      "file": "decision/rules_engine.py",
+      "line": 78,
+      "params": [
+        {
+          "name": "label",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "condition",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "location",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"bengaluru\""
+        }
+      ],
+      "returns": "Record<string, string | undefined>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "load_rules",
+      "file": "decision/rules_engine.py",
+      "line": 25,
+      "reason": "uses state outside its arguments (`global`): a port would own a second copy"
+    },
+    {
+      "name": "load_ignore_labels",
+      "file": "decision/rules_engine.py",
+      "line": 37,
+      "reason": "uses state outside its arguments (`global`): a port would own a second copy"
+    }
+  ]
+}

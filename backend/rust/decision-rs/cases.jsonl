@@ -1,0 +1,891 @@
+{"fn": "resolve_condition", "args": ["B", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["abc", "trailing.ab"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["😀", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} items", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["HELLOemoji 👍🏽 mix", ".leading"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["src/a/b.ts", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["HELLO", "İstanbulline1\nline2"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣ", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", "é"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a.b.c", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2{name} has {count} items", ":"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", ""], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["emoji 👍🏽 mix", "x"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé", "trailing."], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ns:key.path", "日本語のテキスト"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["key_name-1", "a😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["straße", "key_name-1"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading😀", "DING😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leadinga", "din"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..b", "a😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ab", "😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "a:b:cİstanbul"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a.b.c", ".B"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣ", "ab"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["N", "İstanbul😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2", "1\n"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparated", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["trailing.", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2", "emoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "a"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト  padded  ", "ünïcödé"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé", "ab"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a.b.c", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["😀", "😀abc"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..bstraße", "ab"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["é  padded  ", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a:b:c", "a.b.ca:b:c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["hello world", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a:b:c", "B:"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparated", "trailing../x/**/*.json"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["straßesrc/a/b.ts", "HELLOkey_name-1"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", "a😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a.b.cns:key.path", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a.b.c", ":"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ns:key.path", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ab", "a:b:cline1\nline2"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a:", "a:b:c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2", "ab  padded  "], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [":", "line1\nline2"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödéns:key.path", ".p"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", "./x/**/*.json"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ns:key.path", "İstanbul"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["", "İstanbul"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト", "abc"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", "😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["﻿bom", "ΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ey_", "key_name-1"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2trailing.", "a..bHELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["﻿bom", "a"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["DDE", "  padded  "], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["﻿bom", "a:b:c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["aba", "ba"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", "src/a/b.ts"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a😀b😀ca..b", "a.b.c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["c", "a😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "key_name-1"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [":", ":"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparated", "tab"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣ", "a..ba..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..b", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", "a"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", "ns:key.path"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["./x/**/*.json", "./x/**"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a:b:c", ":"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["HELLO", "a😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["src/a/b.ts", "key_name-1"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [":", "tab\tseparateda..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} items", "ünïcödé"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["emoji 👍🏽 mixhello world", "straßeé"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["\tsepa", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["hello", "tab\tseparated{name} has {count} items"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé", "cöd"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..b", "é"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparateda.b.c", "é  padded  "], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ab  padded  ", "日本語のテキスト"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト", "の"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["abc", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["./x/**/*.json", "line1\nline2"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "{name} has {count} items"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [" wor", "hello world"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ns:key.path", "trailing."], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["é日本語のテキスト", "  padded  "], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣ", "abc"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト", "hello worldemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a😀b😀c", "{name} has {count} itemsa😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト", ".leading"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["Hello World", "a..bab"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..b", "HELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["Hello World", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["😀", "ünïcödéa😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["", "Hello World"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["emoji 👍🏽 mix", "😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [":", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["hello world", "hello"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["key_name-1", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tanb", "İstanbul"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".b", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["./x/**/*.json", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["HELLO", "O"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト", "é"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["straße", "😀.leading"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparated", "﻿bom"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2", "HELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト", "a:b:c:"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["emoji 👍🏽 mix", "ΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["cödé", "ünïcödé"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} items", "COUNT} ITEM"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} items", "a:b:c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} items", "ΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé", "a😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["﻿boma:b:c", "om"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["HELLO", "emoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["abc", "{name} has {count} items"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} items", "abc"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["é", "a.b.c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} items.leading", "trailing."], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["straße", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..bline1\nline2", "abc"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ns:key.path", "ns:key.path"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..b", "  padded  src/a/b.ts"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキストa", "helloé"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a:b:c  padded  ", "./x/**/*.json"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["abc", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["HELLO", "a:b:c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparatedabc", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣ", "a:b:c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [":", ".leading"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["", "trailing.日本語のテキスト"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..b", ".B"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["hello", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparated./x/**/*.json", "﻿bom"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["﻿bomemoji 👍🏽 mix", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["Hello WorldHELLO", "日本語のテキスト"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [":src/a/b.ts", "a"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["emoji 👍🏽 mix", "Hello World"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", "{name} has {count} items"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["", ""], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", ".leading"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé:", "straße"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣab", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["HELLOline1\nline2", "😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["Hell", "日本語のテキストHello World"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["LLO", "HELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", "key_name-1"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [" padd", "  padded  "], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["key_name-1", "HELLOline1\nline2"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ATEDA😀", "tab\tseparateda😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a:b:ctrailing.", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [":", "HELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a.b.c", "日本語のテキスト"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["", "ns:key.path"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["O", "HELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", "ünïcödé"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", "a  padded  "], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["{name} has {count} itemshello", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé", ":"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ns:key.path", "a..bemoji 👍🏽 mix"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["  padded  ", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["b", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["s", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ünïcödé", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["Hello World", "straße"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ab", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["C", "a😀b😀c"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["Hello Worldsrc/a/b.ts", "日本語のテキスト"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ab", "a..b😀"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["😀", "tab\tseparated"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["é", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a..b", "key_name-1"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": [".leading", "Hello World"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "abc{name} has {count} items"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["src/a/b.tsa😀b😀c", "ünïcödé"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["tab\tseparatedé", "ns:key.pathstraße"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["hello worlda:b:c", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "HELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["./x/**/*.json", "abcHELLO"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2", "﻿bom"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["line1\nline2", "hello world"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語のテキスト", "hello world"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["src/a/b.ts", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["src/a/b.ts", ".leading"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["﻿bom", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a", "emoji 👍🏽 mixhello"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["  padded  ", "hello"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["héllo wörld", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["👍🏽 thumbs", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["日本語", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["İstanbul", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["straße", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ılık ırmak", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["👨‍👩‍👧 family", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a b", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["ΣΊΣΥΦΟΣ", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a😀b", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["﻿bom", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a²b x½ y①", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["aⅠb Ⅻ", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["a𐐀b 𝐀bc", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["कि ٣٤", "a..b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", {"$undefined": true}], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "héllo wörld"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "👍🏽 thumbs"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "日本語"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", ""], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "é"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "İstanbul"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "straße"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "ılık ırmak"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "👨‍👩‍👧 family"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "a b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "ΣΊΣΥΦΟΣ"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "a😀b"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "﻿bom"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "a²b x½ y①"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "aⅠb Ⅻ"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "a𐐀b 𝐀bc"], "ok": null, "post": true}
+{"fn": "resolve_condition", "args": ["B", "कि ٣٤"], "ok": null, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a😀b😀ca..b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["src/a/b.tsa:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["日本語のテキスト"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["abc"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["emoji 👍🏽 mix  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["./x/**/*.json"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["src/a/b.ts"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a😀b😀ca.b.c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [""], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["日本語のテキストünïcödé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ns:key.path"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [":"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["key_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["HELLO"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a..b:"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leading"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["line1\nline2a.b.c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["emoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ns:key.patha"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a.b.c.leading"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["straße"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ns:key.pathtab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing."], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a😀b😀c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["😀"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["{name} has {count} items:"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["line1\nline2"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["{name} has {count} itemsİstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:cé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["HELLOab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello world"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbul:"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["helloa.b.c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["src/a/b.tskey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["﻿bomab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["{name} has {count} items"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["Hello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["😀key_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:c{name} has {count} items"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a.b.c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["日本語のテキストa:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ns:key.pathİstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["src/a/b.tssrc/a/b.ts"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a..b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello worlda:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["😀HELLO"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödéHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["aΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:cHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödé日本語のテキスト"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparatedΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["helloİstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello world  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparated:"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing.trailing."], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["key_name-1{name} has {count} items"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["HELLOstraße"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a.b.cé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["{name} has {count} items日本語のテキスト"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["key_name-1./x/**/*.json"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["日本語のテキストhello world"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ΣΊΣΥΦΟΣHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["é"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello.leading"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparateda"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["abline1\nline2"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["😀line1\nline2"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hellohello world"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["é./x/**/*.json"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing.﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbulemoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["Hello Worlda..b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [":ab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ns:key.pathünïcödé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["line1\nline2İstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:ca..b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["src/a/b.tsHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leadingkey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödésrc/a/b.ts"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbul😀"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leadingünïcödé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["﻿bomtab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing.日本語のテキスト"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ΣΊΣΥΦΟΣ{name} has {count} items"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["  padded  ab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leadingΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["helloa..b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbulhello world"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["atrailing."], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a.b.c./x/**/*.json"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödétab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["  padded  :"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a😀b😀cab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a..ba..b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["key_name-1Hello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["helloa"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["Hello Worldhello"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["  padded  src/a/b.ts"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["日本語のテキストtab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["straßeemoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a.b.cemoji 👍🏽 mix"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["./x/**/*.jsonHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["key_name-1hello"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödéline1\nline2"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["./x/**/*.jsonabc"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["HELLO./x/**/*.json"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leadinga..b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a..bsrc/a/b.ts"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödé  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["./x/**/*.json日本語のテキスト"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbulΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["{name} has {count} itemsstraße"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello worldtrailing."], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["éé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["éa"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["  padded  Hello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["aHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparatedtrailing."], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:cab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leadingtab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparated./x/**/*.json"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a{name} has {count} items"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["emoji 👍🏽 mix.leading"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparatedline1\nline2"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["é:"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["helloab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:cns:key.path"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["﻿boma:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbul  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ab﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello worldkey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello world:"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["﻿bomİstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["HELLOa:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing.Hello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["  padded    padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödé😀"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["abca:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["HELLOa😀b😀c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbulé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["key_name-1a.b.c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["HELLO日本語のテキスト"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing.key_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:ca.b.c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ΣΊΣΥΦΟΣ./x/**/*.json"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing.a.b.c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["helloünïcödé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["straße﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["日本語のテキスト﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ns:key.pathline1\nline2"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["abc﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["src/a/b.ts﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["aHELLO"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a.b.cns:key.path"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödéhello"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello worldtab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["astraße"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["{name} has {count} items.leading"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["İstanbulHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["Hello Worlda:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["./x/**/*.jsonΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["é  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:csrc/a/b.ts"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leadingHello World"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ahello world"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ab日本語のテキスト"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello worldns:key.path"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparated﻿bom"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["abhello world"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ékey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["trailing.tab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["emoji 👍🏽 mixünïcödé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello worldİstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["abca😀b😀c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["straße  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a:b:cİstanbul"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["key_name-1abc"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparatedkey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödéab"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ünïcödékey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["line1\nline2😀"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["tab\tseparateda:b:c"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["hello worldΣΊΣΥΦΟΣ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["emoji 👍🏽 mixkey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["emoji 👍🏽 mixé"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a.b.chello world"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": [".leadingHELLO"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["Hello Worldkey_name-1"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["😀tab\tseparated"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["src/a/b.ts  padded  "], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["héllo wörld"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["👍🏽 thumbs"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["日本語"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["ılık ırmak"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["👨‍👩‍👧 family"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a😀b"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a²b x½ y①"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["aⅠb Ⅻ"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["a𐐀b 𝐀bc"], "ok": false, "post": true}
+{"fn": "is_ignored_label", "args": ["कि ٣٤"], "ok": false, "post": true}
+{"fn": "get_available_conditions", "args": ["emoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparatedtab\tseparated"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparated"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ab:"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparatedkey_name-1"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["  padded  "], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["﻿bomline1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["日本語のテキスト"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["HELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ab"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.json"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["line1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello World"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["straße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [":"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["é"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["İstanbulstraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [".leading  padded  "], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["İstanbul"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [""], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a.b.c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a.b.cΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["{name} has {count} items"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["abcİstanbul"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀ca..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["éHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["😀"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.ts"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["straßea:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["abc"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["straßetab\tseparated"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [".leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hello"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["key_name-1"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.jsonΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["trailing.ab"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [".leadingtab\tseparated"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["﻿bom"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparateda"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hello world"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ns:key.path"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["HELLOkey_name-1"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["  padded  hello"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["straße😀"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["{name} has {count} items{name} has {count} items"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparated./x/**/*.json"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["trailing.a.b.c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["line1\nline2ünïcödé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["key_name-1hello world"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.json./x/**/*.json"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["trailing."], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["  padded  ﻿bom"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello Worldemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["é:"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["aba..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["key_name-1./x/**/*.json"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀c﻿bom"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["日本語のテキストkey_name-1"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ns:key.path:"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["key_name-1line1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödéa:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.jsona:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödé😀"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:c{name} has {count} items"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a..bline1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀cns:key.path"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hello日本語のテキスト"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["日本語のテキストstraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["éstraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["akey_name-1"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["line1\nline2é"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hellotab\tseparated"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["﻿boma"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a日本語のテキスト"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["straßeab"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello Worldline1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["é.leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ésrc/a/b.ts"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.jsonemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparatedHello World"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödé.leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:cHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀c.leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a..bkey_name-1"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["HELLOline1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["abc﻿bom"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:ca..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.jsonsrc/a/b.ts"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["日本語のテキストHello World"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["{name} has {count} itemsHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a.b.cstraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [":İstanbul"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a..ba..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["line1\nline2a:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödéé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [":.leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello WorldHello World"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hellotrailing."], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["straßeHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.tsΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello Worlda.b.c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [":ünïcödé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["{name} has {count} itemsabc"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:chello"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["aline1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["aé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ab  padded  "], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [":key_name-1"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello Worlda..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a.b.ca.b.c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparatedΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["HELLOa"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["  padded  HELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:cé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["HELLOΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["abca:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["aba:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:ca"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.tsHello World"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödéemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["﻿bom  padded  "], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["  padded  ./x/**/*.json"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["﻿bomab"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀c./x/**/*.json"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.jsonns:key.path"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ΣΊΣΥΦΟΣhello"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.tsns:key.path"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.json.leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hello worldns:key.path"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hello worldhello"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparatedline1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ahello"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hello worlda😀b😀c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["İstanbulemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödé﻿bom"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.ts日本語のテキスト"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["abcsrc/a/b.ts"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:chello world"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödéhello world"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["trailing.Hello World"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello Worldtrailing."], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:ca:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a..b:"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["日本語のテキストtrailing."], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["./x/**/*.jsonHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀chello world"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a.b.cünïcödé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["😀ab"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["absrc/a/b.ts"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["line1\nline2line1\nline2"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["abca"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["::"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.ts{name} has {count} items"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ababc"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["HELLOa😀b😀c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:cstraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["{name} has {count} items./x/**/*.json"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["hellostraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["﻿bomns:key.path"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.tsHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.tssrc/a/b.ts"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["日本語のテキストhello world"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": [".leadingemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello Worldstraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["{name} has {count} itemsemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ΣΊΣΥΦΟΣstraße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["line1\nline2straße"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["aemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ünïcödéHello World"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ns:key.pathΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["trailing.  padded  "], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ns:key.patha..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["﻿bomHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparatedé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["Hello Worldabc"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["aünïcödé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["İstanbultab\tseparated"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["HELLOsrc/a/b.ts"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.tsa..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a:b:c.leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["tab\tseparateda..b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["helloa:b:c"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["emoji 👍🏽 mixHELLO"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.ts:"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["helloemoji 👍🏽 mix"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["line1\nline2ΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b😀cΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["key_name-1tab\tseparated"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["emoji 👍🏽 mix日本語のテキスト"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ns:key.pathünïcödé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["😀.leading"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a..bΣΊΣΥΦΟΣ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["src/a/b.tsa"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["emoji 👍🏽 mixé"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["héllo wörld"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["👍🏽 thumbs"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["日本語"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["ılık ırmak"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["👨‍👩‍👧 family"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a😀b"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a²b x½ y①"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["aⅠb Ⅻ"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["a𐐀b 𝐀bc"], "ok": [], "post": true}
+{"fn": "get_available_conditions", "args": ["कि ٣٤"], "ok": [], "post": true}
+{"fn": "get_recommendation", "args": ["./x/**/*.json", "abemoji 👍🏽 mix"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", {"$undefined": true}, "Hello Worldhello"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["İstanbul", ":İstanbul", "key_name-1"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["HELLO", "a..b", "Hello World"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["./x/**/*.json", "a😀b😀c", "**/*."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a..b", "é", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["trailing.", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1", "Hello World", "😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["", "straße"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["﻿bom", "ünïcödé", "d"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mixkey_name-1", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", "﻿bom", "😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a..b", "ns:key.path"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["éab", "ab  padded  ", "trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world", "", "straße"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["src/a/b.tsa", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["İstanbul", "tab\tseparated", "ünïcödé"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["helloHELLO", "a:b:c", "abc"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["b😀", "line1\nline2a😀b😀c", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a:b:ca:b:c", "", "﻿bom"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", {"$undefined": true}, ".leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["abcabc", "{name} has {count} itemsemoji 👍🏽 mix", "key_name-1"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a:b:ca:b:c", ".leading", "abc"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキスト", {"$undefined": true}, "スト"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["{name} has {count} items", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["d", "﻿bom", "hello world"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1", "ns:key.path", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["{name} has {count} items日本語のテキスト", ":C", "a:b:c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello World", {"$undefined": true}, " WORLD"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mix", ".leading", "a..b"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["line1\nline2", "ab", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello World", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a:b:c", "a", "a"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ünïcödéünïcödé", "line1\nline2"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a..b", "a..b", "ΣΊΣΥΦΟΣa..b"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキスト", "😀", ".leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["", {"$undefined": true}, "日本語のテキスト./x/**/*.json"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["HELLO", "İstanbulhello world"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ😀", "hello", "ns:key.path"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a😀b😀c", "trailing.", "Hello World"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ns:key.path", "é", ".pat"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["HELLO", "O"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a😀b😀c", "c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello", "a..b", "ünïcödé"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["src/a/b.ts", ":", "b.t"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello Worldabc", "A:", "a:b:c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["abc", {"$undefined": true}, "trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", ":", "a:b:c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["﻿boma.b.c", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", "hellons:key.path", "😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello World", "éhello", "a😀b😀c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ", {"$undefined": true}, "tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ünïcödé", {"$undefined": true}, "ns:key.path"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ", "{name} has {count} items", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["語", "Hello World日本語のテキスト", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["é", {"$undefined": true}, "﻿bom日本語のテキスト"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a😀b😀c", ".leadingtrailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["  padded  ", "line1\nline2", "key_name-1"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキスト", "😀", "trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello", "İstanbul", "a:b:c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world", {"$undefined": true}, "日本語のテキスト"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["", "src/a/b.ts"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ", "Υ", "İstanbul"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ünïcödé", {"$undefined": true}, "  padded  trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mix", ":", "tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ab", {"$undefined": true}, "😀a:b:c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1", {"$undefined": true}, {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["trailing.", "a..b", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["abc", "src/a/b.ts", "key_name-1"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mix", "MIX"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a..b", {"$undefined": true}, "a.b.c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀hello", "{name} has {count} items", "HELLO"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["I", "a..b", "emoji 👍🏽 mix"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["./x/**/*.json﻿bom", "/*.json﻿bom", "日本語のテキスト"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello World", {"$undefined": true}, "HELLO"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a😀b😀c", {"$undefined": true}, "😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["src/a/b.tssrc/a/b.ts", "a:b:c", "ssrc/"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["", {"$undefined": true}, "Hello World"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキストΣΊΣΥΦΟΣ", "helloa", "Hello World"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world", "tab\tseparated", ".leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world", {"$undefined": true}, "😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["./x/**/*.json", {"$undefined": true}, "ΣΊΣΥΦΟΣa.b.c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ns:key.path", "ns:key.path", ".leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["", "straße", "./x/**/*.json"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1", "tab\tseparated", "ns:key.path"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["D", "ns:key.pathHello World", "hello world"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", {"$undefined": true}, "tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキスト:", {"$undefined": true}, "line1\nline2"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["trailing.", "trailing.hello world", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [".leading", "ad", "ab"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ", "ΣΊΣΥΦΟΣ", "﻿bom"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["﻿bom", "éé", "a.b.c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a.b.c", "emoji 👍🏽 mix", "tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["llo ", "ab", "hello world"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", "a", "😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ns:key.path", "y.pat"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["abc", "abc", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ul", "src/a/b.ts", "İstanbul"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world﻿bom", "a😀b😀c", "helloünïcödé"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["abns:key.path", "a..b", "  padded  "], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["straße", "日本語のテキスト", "HELLO.leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["HELLO", "line1\nline2", "﻿bom"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ", "ab"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ./x/**/*.json", "a..b", "ünïcödé"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["HELLO", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", "a:b:c", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["  padded  ", "ab", "hello  padded  "], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a😀b😀c", "İstanbula:b:c", "a..b"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", "abc", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ab", {"$undefined": true}, "abc"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", "a😀b😀c", "./x/**/*.json"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["{name} has {count} items.leading", "trailing.", "straße"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a.b.c", "ns:key.pathsrc/a/b.ts", "é"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mix", "emoji 👍🏽 mixa..b", ".leadingline1\nline2"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", "a..b", "  padded    padded  "], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", {"$undefined": true}, "日本語のテキスト"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["İstanbula..b", "😀", "emoji 👍🏽 mix"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ns:key.path", "pa", "hello worldhello world"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀trailing.", {"$undefined": true}, "key_name-1"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["{name} has {count} itemsstraße", "abhello", "ns:key.path"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["{name} has {count} items./x/**/*.json", "", "{name} has {count} itemsab"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mix", "﻿bom", "moji "], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["**/*.j", "./x/**/*.json", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1", "a.b.c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [".leading", "ünïcödé", "src/a/b.ts"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mix", "tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", "日本語のテキスト", "a😀b😀c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ünïcödéabc", "ΣΊΣΥΦΟΣ", "İstanbulünïcödé"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["L{NAME} HAS {COUNT", "İstanbul{name} has {count} items", "straße"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ATE", {"$undefined": true}, "tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["./x/**/*.jsonΣΊΣΥΦΟΣ", "aba"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["é", "a.b.c", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a:b:c", "HELLO", ""], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["line1\nline2", "😀", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["straßehello", "r", ":"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["straße", "HELLO", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1a.b.c", "{name} has {count} items", ":"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1", {"$undefined": true}, "me"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mixstraße", "a😀b😀c", "trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a", "é", "trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["İstanbul", "tab\tseparated", "line1\nline2"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ünïcödé", "a:b:c", "line1\nline2"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ns:key.path", {"$undefined": true}, "  padded  😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a", "{name} has {count} items", "Hello World日本語のテキスト"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["{name} has {count} itemsünïcödé", "ünïcödé", "İstanbul"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ", "a..b", "Σ"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["emoji 👍🏽 mix", "ab"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["line1\nline2", {"$undefined": true}, "tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["  padded  ", "{name} has {count} items./x/**/*.json"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["trailing.", "ünïcödé", "İstanbul"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["語の", "日本語のテキスト", "a"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["straße", {"$undefined": true}, "./x/**/*.json"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["./x/**/*.json", "abtab\tseparated", "ΣΊΣΥΦΟΣ"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world", ":", "😀tab\tseparated"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["line1\nline2", "1\nline", "Hello Worldstraße"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["src/a/b.ts﻿bom", "ΣΊΣΥΦΟΣ", "  padded  src/a/b.ts"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello", "İstanbul{name} has {count} items", ".leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a:b:c", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a..bΣΊΣΥΦΟΣ", "日本語", "日本語のテキスト"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", "ab日本語のテキスト", "ΣΊΣΥΦΟΣ"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ab", "abHELLO", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ΣΊΣΥΦΟΣ", "", "abline1\nline2"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["😀", "İstanbula", "a😀b😀c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello World", "line1\nline2"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["anbul", {"$undefined": true}, "abİstanbul"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["é", "Hello World", "a😀b😀c"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":İstanbul", "hello world", "TANBUL"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello World", "abcΣΊΣΥΦΟΣ", "aabc"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["İstanbulsrc/a/b.ts", "src/a/b.ts", "😀"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキスト", "straße", "./x/**/*.jsontrailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["line1\nline2key_name-1", "a..b", ".leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["İstanbul.leading", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["trailing.", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ab  padded  ", {"$undefined": true}, "straße"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [".leading", "eading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ns:key.path", {"$undefined": true}, "İstanbul"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["n", {"$undefined": true}, "key_name-1"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["hello world", {"$undefined": true}, "a:b:cns:key.path"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [".leadingemoji 👍🏽 mix", "", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["本語の", "日本語のテキスト", "é"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello Worldİstanbul", "  padded  ", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["key_name-1", "ünïcödé"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [":", "./x/**/*.json", "a"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["{name} has {count} items./x/**/*.json", {"$undefined": true}, ".leading"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["Hello World﻿bom", "a:b:c", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a..b", "./x/**/*.json", "key_name-1trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキスト", {"$undefined": true}, "日本語の"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["straße", "straße", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["日本語のテキスト", "﻿bom", "﻿bom"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["abc😀", "é", "emoji 👍🏽 mix"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["ji 👍🏽 ", "hello", "emoji 👍🏽 mix"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["trailing.", "a.b.c", "abc"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a:b:c", {"$undefined": true}, "trailing."], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": [".leading", {"$undefined": true}], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["", ".leading", "emoji 👍🏽 mixab"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_recommendation", "args": ["a:b:c", {"$undefined": true}, "Hello World"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true}
+{"fn": "get_available_conditions", "args": ["bottle"], "ok": ["empty", "contaminated"], "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_available_conditions_multi_vs_single_default","file":"tests/test_rules_engine.py","line":46}}
+{"fn": "get_available_conditions", "args": ["battery"], "ok": ["intact", "damaged"], "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_available_conditions_multi_vs_single_default","file":"tests/test_rules_engine.py","line":47}}
+{"fn": "get_available_conditions", "args": ["book"], "ok": [], "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_available_conditions_multi_vs_single_default","file":"tests/test_rules_engine.py","line":48}}
+{"fn": "get_available_conditions", "args": ["unknown_widget"], "ok": [], "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_available_conditions_multi_vs_single_default","file":"tests/test_rules_engine.py","line":49}}
+{"fn": "get_available_conditions", "args": [" Bottle "], "ok": ["empty", "contaminated"], "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_available_conditions_multi_vs_single_default","file":"tests/test_rules_engine.py","line":50}}
+{"fn": "get_recommendation", "args": ["bottle", "empty", "bengaluru"], "ok": {"category": "dry_waste", "action": "recycle", "bin_type": "blue_dry", "instruction": "Rinse lightly if needed and place in the dry recycling bin with cap secured.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":23}}
+{"fn": "get_recommendation", "args": ["bottle", "contaminated", "bengaluru"], "ok": {"category": "general_waste", "action": "discard", "bin_type": "grey_general", "instruction": "Contains food or non-recyclable residue. Rinse thoroughly to recycle, or dispose in general waste.", "warning": "Liquid or food residue can contaminate dry recyclables."}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":29}}
+{"fn": "get_recommendation", "args": ["battery", "damaged", "bengaluru"], "ok": {"category": "hazardous_waste", "action": "hazardous_drop_off", "bin_type": "red_hazardous", "instruction": "Place in a non-conductive container away from flammables and bring to a hazardous e-waste facility.", "warning": "Damaged or leaking batteries pose a fire and chemical hazard."}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":34}}
+{"fn": "get_recommendation", "args": ["banana_peel", "fresh", "bengaluru"], "ok": {"category": "wet_waste", "action": "compost", "bin_type": "green_wet", "instruction": "Place in the wet/organic waste bin for composting.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":40}}
+{"fn": "get_recommendation", "args": ["bottle", null, "bengaluru"], "ok": {"category": "dry_waste", "action": "recycle", "bin_type": "blue_dry", "instruction": "Confirm the bottle is empty and dry before placing it in the dry recycling bin.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_no_condition_uses_default","file":"tests/test_rules_engine.py","line":66}}
+{"fn": "get_recommendation", "args": ["book", null, "bengaluru"], "ok": {"category": "dry_waste", "action": "donate_or_recycle", "bin_type": "blue_dry", "instruction": "Donate or reuse if readable; otherwise recycle with dry paper waste.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_no_condition_uses_default","file":"tests/test_rules_engine.py","line":71}}
+{"fn": "get_recommendation", "args": ["bottle", "melted", "bengaluru"], "ok": {"category": "dry_waste", "action": "recycle", "bin_type": "blue_dry", "instruction": "Confirm the bottle is empty and dry before placing it in the dry recycling bin.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_unrecognized_condition_falls_back_to_default","file":"tests/test_rules_engine.py","line":81}}
+{"fn": "get_recommendation", "args": ["bottle", "unknown", "bengaluru"], "ok": {"category": "dry_waste", "action": "recycle", "bin_type": "blue_dry", "instruction": "Confirm the bottle is empty and dry before placing it in the dry recycling bin.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_unrecognized_condition_falls_back_to_default","file":"tests/test_rules_engine.py","line":82}}
+{"fn": "get_recommendation", "args": [" Bottle ", " EMPTY ", "mumbai"], "ok": {"category": "dry_waste", "action": "recycle", "bin_type": "blue_dry", "instruction": "Rinse lightly if needed and place in the dry recycling bin with cap secured.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_condition_and_label_whitespace_and_case_normalization","file":"tests/test_rules_engine.py","line":88}}
+{"fn": "get_recommendation", "args": ["dining table", "empty", "bengaluru"], "ok": {"category": "unknown", "action": "manual_check", "bin_type": "unknown", "instruction": "Object not recognized in local waste rules — please check manually.", "warning": null}, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_unknown_object_returns_none_and_fallback","file":"tests/test_rules_engine.py","line":99}}
+{"fn": "is_ignored_label", "args": ["dining table"], "ok": true, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_ignore_labels","file":"tests/test_rules_engine.py","line":55}}
+{"fn": "is_ignored_label", "args": ["Potted Plant"], "ok": true, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_ignore_labels","file":"tests/test_rules_engine.py","line":56}}
+{"fn": "is_ignored_label", "args": ["person"], "ok": true, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_ignore_labels","file":"tests/test_rules_engine.py","line":57}}
+{"fn": "is_ignored_label", "args": ["bottle"], "ok": false, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_ignore_labels","file":"tests/test_rules_engine.py","line":58}}
+{"fn": "is_ignored_label", "args": [""], "ok": false, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_ignore_labels","file":"tests/test_rules_engine.py","line":59}}
+{"fn": "resolve_condition", "args": ["bottle", "empty"], "ok": "empty", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":22}}
+{"fn": "resolve_condition", "args": ["bottle", "contaminated"], "ok": "contaminated", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":29}}
+{"fn": "resolve_condition", "args": ["battery", "damaged"], "ok": "damaged", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":33}}
+{"fn": "resolve_condition", "args": ["banana_peel", "fresh"], "ok": "fresh", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_explicit_condition","file":"tests/test_rules_engine.py","line":40}}
+{"fn": "resolve_condition", "args": ["bottle", null], "ok": "unknown", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_no_condition_uses_default","file":"tests/test_rules_engine.py","line":64}}
+{"fn": "resolve_condition", "args": ["bottle", "   "], "ok": "unknown", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_no_condition_uses_default","file":"tests/test_rules_engine.py","line":65}}
+{"fn": "resolve_condition", "args": ["book", null], "ok": "default", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_no_condition_uses_default","file":"tests/test_rules_engine.py","line":70}}
+{"fn": "resolve_condition", "args": ["bottle", "melted"], "ok": "unknown", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_unrecognized_condition_falls_back_to_default","file":"tests/test_rules_engine.py","line":78}}
+{"fn": "resolve_condition", "args": ["book", "contaminated"], "ok": "default", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_unrecognized_condition_falls_back_to_default","file":"tests/test_rules_engine.py","line":79}}
+{"fn": "resolve_condition", "args": ["bottle", "unknown"], "ok": "unknown", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_known_object_unrecognized_condition_falls_back_to_default","file":"tests/test_rules_engine.py","line":82}}
+{"fn": "resolve_condition", "args": [" Bottle ", " EMPTY "], "ok": "empty", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_condition_and_label_whitespace_and_case_normalization","file":"tests/test_rules_engine.py","line":87}}
+{"fn": "resolve_condition", "args": ["bottle", " EMPTY "], "ok": "empty", "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_condition_and_label_whitespace_and_case_normalization","file":"tests/test_rules_engine.py","line":88}}
+{"fn": "resolve_condition", "args": ["dining table", "empty"], "ok": null, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_unknown_object_returns_none_and_fallback","file":"tests/test_rules_engine.py","line":95}}
+{"fn": "resolve_condition", "args": ["unknown_widget", null], "ok": null, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_unknown_object_returns_none_and_fallback","file":"tests/test_rules_engine.py","line":96}}
+{"fn": "resolve_condition", "args": ["", "empty"], "ok": null, "post": true,"from":{"source":"tests","test":"tests/test_rules_engine.py::test_unknown_object_returns_none_and_fallback","file":"tests/test_rules_engine.py","line":97}}
