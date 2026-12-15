@@ -249,5 +249,16 @@ mod tests {
 
         let fallback = engine.get_recommendation("unknown_widget", None, "bengaluru");
         assert_eq!(fallback["action"], "manual_check");
+
+        let scissors = engine.get_recommendation("scissors", Some("broken"), "bengaluru");
+        assert_eq!(scissors["bin_type"], "blue_dry");
+
+        let laptop = engine.get_recommendation("laptop", Some("broken"), "bengaluru");
+        assert_eq!(laptop["bin_type"], "red_hazardous");
+
+        let pen = engine.get_recommendation("pen", Some("empty"), "bengaluru");
+        assert_eq!(pen["bin_type"], "grey_general");
+
+        assert!(engine.is_ignored_label("traffic light"));
     }
 }

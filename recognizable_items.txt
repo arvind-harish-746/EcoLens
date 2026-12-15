@@ -1,0 +1,118 @@
+EcoLens AR — Recognizable Items & Disposal Rules Reference
+=========================================================
+
+This document lists every object label supported by EcoLens, based on the
+current YOLOv8n ONNX model (COCO-80 classes) and waste_rules.json.
+
+BIN COLOR LEGEND
+----------------
+- blue_dry       -> Blue Dry / Recycling Bin (paper, dry plastics, reusable items)
+- green_wet      -> Green Wet / Organic Bin (food scraps, peels, compostables)
+- red_hazardous  -> Red Hazardous / E-Waste Drop-Off (electronics, batteries)
+- grey_general   -> Grey General Waste Bin (soiled, composite, or broken non-recyclables)
+
+
+================================================================================
+1. ITEMS DETECTABLE LIVE BY THE CAMERA RIGHT NOW (44 items via yolov8n.onnx)
+================================================================================
+
+A. Stationery & Desk Items
+--------------------------
+- book          | Default Bin: blue_dry       | Conditions: (none)
+- scissors      | Default Bin: blue_dry       | Conditions: reusable, broken
+- backpack      | Default Bin: blue_dry       | Conditions: reusable, damaged
+
+B. Electronics & E-Waste
+------------------------
+- laptop        | Default Bin: red_hazardous  | Conditions: working, broken
+- mouse         | Default Bin: red_hazardous  | Conditions: working, broken
+- keyboard      | Default Bin: red_hazardous  | Conditions: working, broken
+- cell phone    | Default Bin: red_hazardous  | Conditions: working, broken
+- remote        | Default Bin: red_hazardous  | Conditions: working, broken
+- hair drier    | Default Bin: red_hazardous  | Conditions: working, broken
+- toaster       | Default Bin: red_hazardous  | Conditions: working, broken
+
+C. Drinkware, Cutlery & Containers
+----------------------------------
+- bottle        | Default Bin: blue_dry       | Conditions: empty, contaminated
+- cup           | Default Bin: blue_dry       | Conditions: empty, contaminated
+- wine glass    | Default Bin: blue_dry       | Conditions: intact, broken
+- bowl          | Default Bin: blue_dry       | Conditions: clean, soiled
+- vase          | Default Bin: blue_dry       | Conditions: intact, broken
+- fork          | Default Bin: grey_general   | Conditions: reusable, disposable
+- spoon         | Default Bin: grey_general   | Conditions: reusable, disposable
+- knife         | Default Bin: grey_general   | Conditions: reusable, broken
+
+D. Food & Organic Waste
+-----------------------
+- banana        | Default Bin: green_wet      | Conditions: fresh, spoiled
+- apple         | Default Bin: green_wet      | Conditions: fresh, spoiled
+- orange        | Default Bin: green_wet      | Conditions: fresh, spoiled
+- broccoli      | Default Bin: green_wet      | Conditions: (none)
+- carrot        | Default Bin: green_wet      | Conditions: (none)
+- sandwich      | Default Bin: green_wet      | Conditions: (none)
+- hot dog       | Default Bin: green_wet      | Conditions: (none)
+- pizza         | Default Bin: green_wet      | Conditions: (none)
+- donut         | Default Bin: green_wet      | Conditions: (none)
+- cake          | Default Bin: green_wet      | Conditions: (none)
+
+E. Personal, Apparel & Everyday Items
+-------------------------------------
+- toothbrush    | Default Bin: grey_general   | Conditions: plastic, bamboo
+- umbrella      | Default Bin: grey_general   | Conditions: reusable, broken
+- handbag       | Default Bin: blue_dry       | Conditions: reusable, damaged
+- tie           | Default Bin: blue_dry       | Conditions: (none)
+- suitcase      | Default Bin: blue_dry       | Conditions: reusable, broken
+- teddy bear    | Default Bin: blue_dry       | Conditions: (none)
+- sports ball   | Default Bin: blue_dry       | Conditions: reusable, damaged
+- frisbee       | Default Bin: blue_dry       | Conditions: reusable, broken
+- kite          | Default Bin: grey_general   | Conditions: (none)
+- tennis racket | Default Bin: blue_dry       | Conditions: (none)
+- baseball bat  | Default Bin: blue_dry       | Conditions: (none)
+- baseball glove| Default Bin: blue_dry       | Conditions: (none)
+- skateboard    | Default Bin: blue_dry       | Conditions: (none)
+- surfboard     | Default Bin: grey_general   | Conditions: (none)
+- skis          | Default Bin: grey_general   | Conditions: (none)
+- snowboard     | Default Bin: grey_general   | Conditions: (none)
+
+
+================================================================================
+2. IGNORED BACKGROUND CLASSES (36 items in ignore_labels.json)
+================================================================================
+These COCO objects are detected by yolov8n.onnx but filtered out automatically
+so they do not clutter the AR camera overlay:
+
+  People & Animals:
+    person, bird, cat, dog, horse, sheep, cow, elephant, bear, zebra, giraffe
+
+  Furniture & Room Fixtures:
+    chair, couch, potted plant, bed, dining table, toilet, tv, microwave,
+    oven, sink, refrigerator, clock, bench
+
+  Vehicles & Street Fixtures:
+    bicycle, car, motorcycle, airplane, bus, train, truck, boat,
+    traffic light, fire hydrant, stop sign, parking meter
+
+
+================================================================================
+3. RULES-READY ITEMS REQUIRING A CUSTOM MODEL (11 items)
+================================================================================
+These labels already have full disposal rules in waste_rules.json, but the
+current pretrained yolov8n.onnx model (COCO-80) does NOT include them in its
+80 output classes. They will appear automatically once a custom-trained
+waste/stationery YOLOv8 ONNX model is used:
+
+  Stationery & Paper:
+    pen           (working, empty)
+    pencil        (usable, stub)
+    notebook      (clean_paper, spiral_bound)   [Note: often detected as "book" by COCO]
+    eraser        (default)
+    ruler         (reusable, broken)
+    stapler       (working, broken)
+    marker        (default)
+    paper         (clean, soiled)
+    cardboard     (clean, soiled)
+
+  Other Custom Waste:
+    battery       (intact, damaged)
+    banana_peel   (fresh, contaminated)           [Note: whole bananas detect as "banana"]

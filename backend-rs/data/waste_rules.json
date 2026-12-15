@@ -119,5 +119,1089 @@
         "warning": null
       }
     }
+  },
+  "scissors": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "broken"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Keep for reuse or donate; if discarding, wrap blades safely and place in dry metal recycling.",
+        "warning": null
+      },
+      "broken": {
+        "category": "dry_waste",
+        "action": "wrap_and_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Wrap sharp blades securely in thick paper or cardboard before placing in dry metal scrap.",
+        "warning": "Exposed sharp blades can injure waste handlers."
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "reuse_or_wrap",
+        "bin_type": "blue_dry",
+        "instruction": "Reuse if functional; otherwise wrap the blades safely and recycle with dry metal waste.",
+        "warning": "Wrap sharp blades before disposal."
+      }
+    }
+  },
+  "backpack": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "damaged"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Empty all pockets and donate to a school, shelter, or textile reuse drive.",
+        "warning": null
+      },
+      "damaged": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Remove reusable buckles or zippers if possible, and place torn synthetic fabric in general waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if still usable; otherwise dispose of worn mixed-material fabric in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "laptop": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "e_waste",
+        "action": "donate_or_trade_in",
+        "bin_type": "red_hazardous",
+        "instruction": "Wipe personal data, then donate, sell, or use a manufacturer trade-in program.",
+        "warning": "Never discard electronics in regular household bins."
+      },
+      "broken": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Bring to an authorized e-waste recycler; lithium batteries must be handled safely.",
+        "warning": "Contains lithium-ion battery and heavy metals — fire and toxic hazard."
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Donate if working or take to an authorized e-waste collection center.",
+        "warning": "Keep out of dry and general household waste."
+      }
+    }
+  },
+  "mouse": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "e_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "red_hazardous",
+        "instruction": "Donate or keep as a spare; if wireless, remove AA/AAA batteries before disposal.",
+        "warning": null
+      },
+      "broken": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Remove any removable batteries and drop off at an e-waste collection point.",
+        "warning": "Electronic components belong in e-waste, not dry recycling."
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Check for batteries, then reuse or drop off at an e-waste bin.",
+        "warning": null
+      }
+    }
+  },
+  "keyboard": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "e_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "red_hazardous",
+        "instruction": "Clean and donate or reuse; remove batteries if wireless.",
+        "warning": null
+      },
+      "broken": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Remove any batteries and drop off at an authorized e-waste recycling bin.",
+        "warning": "Circuit boards inside keyboards must go to e-waste."
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Donate if functional or take to an e-waste collection point.",
+        "warning": null
+      }
+    }
+  },
+  "cell phone": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "e_waste",
+        "action": "donate_or_trade_in",
+        "bin_type": "red_hazardous",
+        "instruction": "Factory-reset your data and donate, refurbish, or trade in.",
+        "warning": "Never throw phones in household waste bins."
+      },
+      "broken": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Drop off at an authorized e-waste recycler; do not puncture a swollen battery.",
+        "warning": "Lithium battery fire hazard if crushed."
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Wipe data if needed and bring to an authorized e-waste drop-off point.",
+        "warning": "Contains lithium battery and recoverable metals."
+      }
+    }
+  },
+  "remote": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "e_waste",
+        "action": "reuse",
+        "bin_type": "red_hazardous",
+        "instruction": "Keep or donate with its matching device.",
+        "warning": null
+      },
+      "broken": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Remove batteries first (dispose separately as hazardous battery waste), then drop off in e-waste.",
+        "warning": "Always remove batteries before discarding remotes."
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Remove batteries and bring the remote to an e-waste collection bin.",
+        "warning": null
+      }
+    }
+  },
+  "hair drier": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "e_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "red_hazardous",
+        "instruction": "Donate or pass on if working safely.",
+        "warning": null
+      },
+      "broken": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Coil the cord and drop off at a small-appliance e-waste collection center.",
+        "warning": "Do not dispose of electrical appliances in regular dry waste."
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Take non-working appliances to an authorized e-waste drop-off point.",
+        "warning": null
+      }
+    }
+  },
+  "toaster": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "e_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "red_hazardous",
+        "instruction": "Empty crumbs and donate if still safe and functional.",
+        "warning": null
+      },
+      "broken": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Drop off at an e-waste or scrap appliance collection center.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "e_waste",
+        "action": "hazardous_drop_off",
+        "bin_type": "red_hazardous",
+        "instruction": "Donate if working or recycle through e-waste.",
+        "warning": null
+      }
+    }
+  },
+  "wine glass": {
+    "default_condition": "unknown",
+    "available_conditions": ["intact", "broken"],
+    "conditions": {
+      "intact": {
+        "category": "dry_waste",
+        "action": "reuse_or_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Wash and reuse or donate if intact; check local glass rules before curbside recycling.",
+        "warning": null
+      },
+      "broken": {
+        "category": "general_waste",
+        "action": "wrap_and_discard",
+        "bin_type": "grey_general",
+        "instruction": "Wrap shards tightly in newspaper or cardboard, label 'Broken Glass', and place in general waste.",
+        "warning": "Broken drinking glass must be wrapped to prevent cuts."
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "reuse_or_wrap",
+        "bin_type": "blue_dry",
+        "instruction": "Reuse if intact; wrap safely in paper if broken.",
+        "warning": null
+      }
+    }
+  },
+  "bowl": {
+    "default_condition": "unknown",
+    "available_conditions": ["clean", "soiled"],
+    "conditions": {
+      "clean": {
+        "category": "dry_waste",
+        "action": "reuse_or_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Wash and reuse if ceramic/metal; if clean disposable paper/plastic, place in dry waste.",
+        "warning": null
+      },
+      "soiled": {
+        "category": "general_waste",
+        "action": "rinse_or_discard",
+        "bin_type": "grey_general",
+        "instruction": "Scrape food into wet waste, then wash if reusable or place soiled disposables in general waste.",
+        "warning": "Food-soaked paper or plastic belongs in general waste unless rinsed."
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "check_and_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Empty food scraps into wet waste and reuse or recycle if clean.",
+        "warning": null
+      }
+    }
+  },
+  "fork": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "disposable"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "wash_and_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Wash and reuse metal cutlery; recycle with scrap metal only if broken.",
+        "warning": null
+      },
+      "disposable": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Small single-use plastic forks usually fall through sorting screens — place in general waste (or compost if certified wooden/PLA).",
+        "warning": null
+      },
+      "unknown": {
+        "category": "general_waste",
+        "action": "check_material",
+        "bin_type": "grey_general",
+        "instruction": "Wash and keep metal cutlery; place small single-use plastic cutlery in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "spoon": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "disposable"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "wash_and_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Wash and reuse metal spoons; recycle with scrap metal if damaged.",
+        "warning": null
+      },
+      "disposable": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Place single-use plastic spoons in general waste (wooden spoons can be composted if clean).",
+        "warning": null
+      },
+      "unknown": {
+        "category": "general_waste",
+        "action": "check_material",
+        "bin_type": "grey_general",
+        "instruction": "Keep reusable metal spoons; dispose single-use plastic spoons in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "knife": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "broken"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "wash_and_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Wash and reuse; if discarding, sheath or wrap the blade before disposal.",
+        "warning": null
+      },
+      "broken": {
+        "category": "general_waste",
+        "action": "wrap_and_discard",
+        "bin_type": "grey_general",
+        "instruction": "Wrap the blade in folded cardboard and tape securely before placing in general waste or metal scrap.",
+        "warning": "Sharp blade hazard — always wrap before disposal."
+      },
+      "unknown": {
+        "category": "general_waste",
+        "action": "wrap_and_discard",
+        "bin_type": "grey_general",
+        "instruction": "Reuse if intact; if discarding, wrap the blade safely in thick cardboard.",
+        "warning": "Sharp edge hazard."
+      }
+    }
+  },
+  "vase": {
+    "default_condition": "unknown",
+    "available_conditions": ["intact", "broken"],
+    "conditions": {
+      "intact": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Empty water/stems into wet waste, then reuse or donate intact ceramic/glass vases.",
+        "warning": null
+      },
+      "broken": {
+        "category": "general_waste",
+        "action": "wrap_and_discard",
+        "bin_type": "grey_general",
+        "instruction": "Wrap broken ceramic or glass shards in newspaper/cardboard and place in general waste.",
+        "warning": "Ceramic and broken glass cannot go in curbside dry recycling."
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "donate_or_wrap",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if intact; wrap safely in paper and discard in general waste if broken.",
+        "warning": null
+      }
+    }
+  },
+  "banana": {
+    "default_condition": "unknown",
+    "available_conditions": ["fresh", "spoiled"],
+    "conditions": {
+      "fresh": {
+        "category": "wet_waste",
+        "action": "compost_peel",
+        "bin_type": "green_wet",
+        "instruction": "Compost the peel in the wet/organic waste bin after removing any produce stickers.",
+        "warning": null
+      },
+      "spoiled": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Place spoiled banana and peel in the wet/organic waste bin for composting.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Remove any plastic stickers and place peels or scraps in the wet/organic bin.",
+        "warning": null
+      }
+    }
+  },
+  "apple": {
+    "default_condition": "unknown",
+    "available_conditions": ["fresh", "spoiled"],
+    "conditions": {
+      "fresh": {
+        "category": "wet_waste",
+        "action": "compost_core",
+        "bin_type": "green_wet",
+        "instruction": "Remove any PLU sticker and place apple cores in the wet/organic waste bin.",
+        "warning": null
+      },
+      "spoiled": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Remove any produce sticker and compost in the wet/organic waste bin.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Place apple cores or spoiled fruit (without stickers) in the wet/organic bin.",
+        "warning": null
+      }
+    }
+  },
+  "orange": {
+    "default_condition": "unknown",
+    "available_conditions": ["fresh", "spoiled"],
+    "conditions": {
+      "fresh": {
+        "category": "wet_waste",
+        "action": "compost_peel",
+        "bin_type": "green_wet",
+        "instruction": "Place citrus peels and pulp in the wet/organic waste bin.",
+        "warning": null
+      },
+      "spoiled": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Place spoiled citrus in the wet/organic waste bin (remove any stickers).",
+        "warning": null
+      },
+      "unknown": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Place orange peels and scraps in the wet/organic bin.",
+        "warning": null
+      }
+    }
+  },
+  "broccoli": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Remove any rubber bands or plastic wrap and place scraps in the wet/organic bin.",
+        "warning": null
+      }
+    }
+  },
+  "carrot": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "wet_waste",
+        "action": "compost",
+        "bin_type": "green_wet",
+        "instruction": "Place carrot peels and ends in the wet/organic waste bin.",
+        "warning": null
+      }
+    }
+  },
+  "sandwich": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "wet_waste",
+        "action": "compost_food",
+        "bin_type": "green_wet",
+        "instruction": "Separate any foil or plastic wrapper (clean dry waste / general waste) and put food scraps in wet waste.",
+        "warning": null
+      }
+    }
+  },
+  "hot dog": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "wet_waste",
+        "action": "compost_food",
+        "bin_type": "green_wet",
+        "instruction": "Put leftover food in wet waste; put greasy paper wrappers or foil in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "pizza": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "wet_waste",
+        "action": "separate_box_and_food",
+        "bin_type": "green_wet",
+        "instruction": "Put leftover pizza in wet waste; recycle clean cardboard box lid in dry waste and put grease-soaked box bottom in general/wet waste.",
+        "warning": "Greasy pizza boxes contaminate paper recycling."
+      }
+    }
+  },
+  "donut": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "wet_waste",
+        "action": "compost_food",
+        "bin_type": "green_wet",
+        "instruction": "Place food scraps in wet waste; dispose of greasy paper sleeves in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "cake": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "wet_waste",
+        "action": "compost_food",
+        "bin_type": "green_wet",
+        "instruction": "Place leftover food in wet waste and remove any plastic toppers or candles first.",
+        "warning": null
+      }
+    }
+  },
+  "toothbrush": {
+    "default_condition": "unknown",
+    "available_conditions": ["plastic", "bamboo"],
+    "conditions": {
+      "plastic": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Plastic toothbrushes cannot be curbside-recycled — place in general waste (or drop at a specialty recycling box).",
+        "warning": null
+      },
+      "bamboo": {
+        "category": "wet_waste",
+        "action": "snap_bristles_and_compost",
+        "bin_type": "green_wet",
+        "instruction": "Pull or snap off the nylon bristle head (general waste) and compost the bamboo handle in wet waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Place standard plastic toothbrushes in general waste (electric toothbrushes belong in e-waste).",
+        "warning": null
+      }
+    }
+  },
+  "umbrella": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "broken"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Keep or donate if working.",
+        "warning": null
+      },
+      "broken": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Mixed metal ribs and synthetic fabric are not curbside-recyclable — place in general waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "general_waste",
+        "action": "reuse_or_discard",
+        "bin_type": "grey_general",
+        "instruction": "Donate if intact; dispose of broken umbrellas in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "handbag": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "damaged"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Empty pockets and donate if still in usable condition.",
+        "warning": null
+      },
+      "damaged": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Place worn synthetic/mixed-material bags in general waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if usable; otherwise discard in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "tie": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate clean ties to clothing drives or thrift stores; recycle textiles if damaged.",
+        "warning": null
+      }
+    }
+  },
+  "suitcase": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "broken"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate usable luggage to charities or shelters.",
+        "warning": null
+      },
+      "broken": {
+        "category": "general_waste",
+        "action": "bulky_waste_drop_off",
+        "bin_type": "grey_general",
+        "instruction": "Drop broken luggage at a bulky waste collection point rather than standard household bins.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if functional; use bulky waste collection if broken.",
+        "warning": null
+      }
+    }
+  },
+  "teddy bear": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Wash and donate clean plush toys; remove batteries first if it is an electronic toy.",
+        "warning": null
+      }
+    }
+  },
+  "sports ball": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "damaged"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate usable sports gear to schools or community centers.",
+        "warning": null
+      },
+      "damaged": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Punctured composite rubber/leather balls belong in general waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if inflated and usable; otherwise place in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "frisbee": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "broken"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Keep or donate if intact.",
+        "warning": null
+      },
+      "broken": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Check for a rigid plastic recycling symbol; recycle in dry waste if marked, else general waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Reuse if intact; check plastic code before placing in dry waste.",
+        "warning": null
+      }
+    }
+  },
+  "kite": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Reuse if intact; if broken, bundle string safely so it does not tangle wildlife or machinery and place in general waste.",
+        "warning": "Loose kite string poses an entanglement hazard to birds and sorting equipment."
+      }
+    }
+  },
+  "tennis racket": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if usable; composite frames cannot go in curbside recycling (use general/bulky waste if broken).",
+        "warning": null
+      }
+    }
+  },
+  "baseball bat": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if intact; untreated wood or aluminum bats can be recycled at scrap/wood centers.",
+        "warning": null
+      }
+    }
+  },
+  "baseball glove": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate usable sports gloves; place torn leather/synthetic gloves in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "skateboard": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if rideable; separate metal trucks for scrap recycling if dismantling a broken board.",
+        "warning": null
+      }
+    }
+  },
+  "surfboard": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "general_waste",
+        "action": "donate_or_bulky",
+        "bin_type": "grey_general",
+        "instruction": "Donate or repair if usable; fiberglass foam boards require bulky/specialty disposal.",
+        "warning": null
+      }
+    }
+  },
+  "skis": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "general_waste",
+        "action": "donate_or_bulky",
+        "bin_type": "grey_general",
+        "instruction": "Donate or resell if usable; composite skis belong in bulky/specialty drop-off.",
+        "warning": null
+      }
+    }
+  },
+  "snowboard": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "general_waste",
+        "action": "donate_or_bulky",
+        "bin_type": "grey_general",
+        "instruction": "Donate if usable; composite boards require bulky/specialty disposal.",
+        "warning": null
+      }
+    }
+  },
+  "pen": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "empty"],
+    "conditions": {
+      "working": {
+        "category": "dry_waste",
+        "action": "reuse_or_donate",
+        "bin_type": "blue_dry",
+        "instruction": "Keep using or donate; refillable pens reduce plastic waste.",
+        "warning": null
+      },
+      "empty": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Empty disposable plastic pens contain ink/metal springs and go in general waste (or specialty stationery recycling boxes).",
+        "warning": null
+      },
+      "unknown": {
+        "category": "general_waste",
+        "action": "check_and_discard",
+        "bin_type": "grey_general",
+        "instruction": "Refill if possible; place empty disposable pens in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "pencil": {
+    "default_condition": "unknown",
+    "available_conditions": ["usable", "stub"],
+    "conditions": {
+      "usable": {
+        "category": "dry_waste",
+        "action": "reuse_or_donate",
+        "bin_type": "blue_dry",
+        "instruction": "Keep using or donate.",
+        "warning": null
+      },
+      "stub": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Remove any metal/rubber eraser ferrule (general waste); pure unpainted wooden shavings can go in wet/compost.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Use until finished, then place painted wooden or mechanical plastic pencils in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "notebook": {
+    "default_condition": "unknown",
+    "available_conditions": ["clean_paper", "spiral_bound"],
+    "conditions": {
+      "clean_paper": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Place dry paper pages in the dry paper recycling bin.",
+        "warning": null
+      },
+      "spiral_bound": {
+        "category": "dry_waste",
+        "action": "separate_and_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Remove metal/plastic spiral coils and plastic covers before recycling the paper pages in dry waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Remove any plastic covers or metal spirals, then recycle paper pages in dry waste.",
+        "warning": null
+      }
+    }
+  },
+  "eraser": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Rubber and vinyl erasers are non-recyclable — place worn erasers in general waste and recycle paper sleeves in dry waste.",
+        "warning": null
+      }
+    }
+  },
+  "ruler": {
+    "default_condition": "unknown",
+    "available_conditions": ["reusable", "broken"],
+    "conditions": {
+      "reusable": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Reuse or donate if intact.",
+        "warning": null
+      },
+      "broken": {
+        "category": "dry_waste",
+        "action": "check_material",
+        "bin_type": "blue_dry",
+        "instruction": "Recycle metal rulers in dry scrap; place snapped plastic rulers in general waste unless marked recyclable.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "reuse_or_check",
+        "bin_type": "blue_dry",
+        "instruction": "Reuse if usable; recycle metal rulers or discard snapped plastic in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "stapler": {
+    "default_condition": "unknown",
+    "available_conditions": ["working", "broken"],
+    "conditions": {
+      "working": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Keep or donate functional staplers.",
+        "warning": null
+      },
+      "broken": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Empty loose staples safely and place mixed metal-plastic staplers in general waste or metal scrap.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "donate_or_reuse",
+        "bin_type": "blue_dry",
+        "instruction": "Donate if functional; discard broken mixed-material staplers in general waste.",
+        "warning": null
+      }
+    }
+  },
+  "marker": {
+    "default_condition": "default",
+    "available_conditions": [],
+    "conditions": {
+      "default": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Cap dried-out markers and place in general waste (or drop in a specialty marker recycling program).",
+        "warning": null
+      }
+    }
+  },
+  "paper": {
+    "default_condition": "unknown",
+    "available_conditions": ["clean", "soiled"],
+    "conditions": {
+      "clean": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Keep clean and dry, then place in the dry paper recycling bin.",
+        "warning": null
+      },
+      "soiled": {
+        "category": "wet_waste",
+        "action": "compost_or_discard",
+        "bin_type": "grey_general",
+        "instruction": "Food-stained or wet paper cannot be recycled — compost uncoated soiled paper or place in general waste.",
+        "warning": "Wet or greasy paper spoils dry recycling batches."
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Ensure paper is dry and unsoiled before placing in dry waste.",
+        "warning": null
+      }
+    }
+  },
+  "cardboard": {
+    "default_condition": "unknown",
+    "available_conditions": ["clean", "soiled"],
+    "conditions": {
+      "clean": {
+        "category": "dry_waste",
+        "action": "flatten_and_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Remove packing tape if possible, flatten boxes, and place in dry recycling.",
+        "warning": null
+      },
+      "soiled": {
+        "category": "general_waste",
+        "action": "discard",
+        "bin_type": "grey_general",
+        "instruction": "Tear off clean sections for dry recycling and place grease-soaked cardboard in general waste.",
+        "warning": null
+      },
+      "unknown": {
+        "category": "dry_waste",
+        "action": "flatten_and_recycle",
+        "bin_type": "blue_dry",
+        "instruction": "Flatten dry cardboard before placing in the dry recycling bin.",
+        "warning": null
+      }
+    }
   }
 }
